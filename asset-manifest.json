@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/HeiligerDecke/Project.git/static/css/main.f491d0c1.css",
+    "main.js": "/HeiligerDecke/Project.git/static/js/main.4ceaa7e0.js",
+    "static/js/453.5e4a00b4.chunk.js": "/HeiligerDecke/Project.git/static/js/453.5e4a00b4.chunk.js",
+    "index.html": "/HeiligerDecke/Project.git/index.html",
+    "main.f491d0c1.css.map": "/HeiligerDecke/Project.git/static/css/main.f491d0c1.css.map",
+    "main.4ceaa7e0.js.map": "/HeiligerDecke/Project.git/static/js/main.4ceaa7e0.js.map",
+    "453.5e4a00b4.chunk.js.map": "/HeiligerDecke/Project.git/static/js/453.5e4a00b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f491d0c1.css",
+    "static/js/main.4ceaa7e0.js"
+  ]
+}
